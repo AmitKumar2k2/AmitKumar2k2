@@ -2,6 +2,8 @@
 
 <img src="assets/amit-kumar.svg" alt="Amit Kumar" width="760">
 
+<br>
+
 **Software Developer**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3200&pause=1200&color=58A6FF&center=true&width=520&lines=Building+clean+web+apps;From+UI+to+APIs+and+data;Always+learning%2C+always+shipping" alt="Building clean web apps" />
