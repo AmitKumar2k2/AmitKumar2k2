@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/amit-kumar.svg" alt="Amit Kumar" width="660">
+<img src="assets/amit-kumar.svg" alt="Amit Kumar" width="600">
 
 <br><br>
 
