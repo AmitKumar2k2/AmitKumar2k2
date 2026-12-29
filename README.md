@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/name-on-dark.svg">
-  <img src="assets/name-on-light.svg" alt="Amit Kumar" width="760">
-</picture>
+<img src="assets/amit-kumar.svg" alt="Amit Kumar" width="760">
 
 **Software Developer**
 
