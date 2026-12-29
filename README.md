@@ -2,7 +2,7 @@
 
 <img src="assets/amit-kumar.svg" alt="Amit Kumar" width="760">
 
-<br><br><br>
+<br><br>
 
 
 **Software Developer**
